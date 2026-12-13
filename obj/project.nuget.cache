@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "oLKai8i4U44=",
+  "success": true,
+  "projectFilePath": "/Users/aleksanderdzhinev/coding/c#/Chess/Chess.csproj",
+  "expectedPackageFiles": [
+    "/Users/aleksanderdzhinev/.nuget/packages/raylib-cs/8.1.0/raylib-cs.8.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
